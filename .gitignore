@@ -1,0 +1,14 @@
+out/
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.ruff_cache/
+*.pt
+*.pth
+*.safetensors
+runs/
+data/
+checkpoints/
